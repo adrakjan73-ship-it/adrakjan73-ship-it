@@ -1,0 +1,8 @@
+node_modules
+.npm
+logs
+*.log
+.env
+auth.json
+database.json
+session
